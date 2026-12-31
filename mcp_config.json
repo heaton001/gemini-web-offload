@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "gwo": {
+      "command": "node",
+      "type": "stdio",
+      "args": ["mcp/server.mjs"]
+    }
+  }
+}

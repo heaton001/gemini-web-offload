@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Gemini Web Offload Bridge",
+  "version": "1.0.2",
+  "description": "Connects your logged-in Gemini Web tab to Antigravity's local MCP server via a silent background tab and in-page control island.",
+  "permissions": ["tabs", "alarms", "storage"],
+  "host_permissions": ["https://gemini.google.com/*", "http://127.0.0.1/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://gemini.google.com/*"],
+      "js": ["content.js"],
+      "css": ["island.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

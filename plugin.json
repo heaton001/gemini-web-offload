@@ -1,0 +1,14 @@
+{
+  "name": "gemini-web-offload",
+  "displayName": "Gemini Web Offload",
+  "version": "1.0.2",
+  "author": "sunhaosheng999-droid",
+  "homepage": "https://github.com/heaton001/gemini-web-offload",
+  "repository": "https://github.com/heaton001/gemini-web-offload",
+  "description": "Zero-dependency Antigravity plugin + MV3 Chrome extension + MCP bridge to offload heavy read-only reasoning to your logged-in Gemini Web tab (host-guided onboarding, one-time Ultra/Pro/Free detection, silent background tab, in-page control island, and raw CDP fallback).",
+  "suggestedPrompts": [
+    "帮我完成 Gemini Web 外脑的首次引导配置与连通测试",
+    "用网页版 Gemini 外脑评审这个模块的架构并给出风险清单",
+    "检查 Gemini Web 外脑状态与当前识别的会员等级"
+  ]
+}
