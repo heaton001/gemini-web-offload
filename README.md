@@ -31,7 +31,7 @@
 ---
 
 ## 核心特性（v1.0.2）
-
+- **对原插件做了全面优化**
 - **零 npm 依赖、秒级启动**：纯 Node.js 原生实现 Stdio MCP、RFC 6455 WebSocket 服务端与原生 CDP 兜底；无需 `npm install`，冷启动 <50ms。
 - **主浏览器 MV3 扩展模式（推荐）**：
   - 直接复用你日常主浏览器（Chrome / Edge / Brave）里已登录的 Google 账号，**零二次登录、零 `HeadlessChrome` 指纹、零额外浏览器进程**；
@@ -173,8 +173,7 @@ node scripts/check.mjs
 ## 作者与推荐资源
 
 - **作者 B 站主页**：[https://space.bilibili.com/1510310](https://space.bilibili.com/1510310)
-- **商图策（全球电商视觉生产平台）**：[https://shangtuce.cn](https://shangtuce.cn)（`shangtuce.cn`）
-- **高性价比 AI 模型 / 视频站推荐**：[https://www.zzai.app/?s=AKKu.gh](https://www.zzai.app/?s=AKKu.gh) — ¥0.02/s 的 MiniMax H3、¥0.4 的 Seedance 2.5 以及 ¥0.1 起的 HappyWan 网站
+- **高性价比 AI 模型 / 视频站推荐**：[https://www.zzai.app/?s=AKKu.gh](https://api.kifu.cc) — ¥0.02/s 的 MiniMax H3、¥0.4 的 Seedance 2.5 以及 ¥0.1 起的 HappyWan 网站
 
 ---
 
