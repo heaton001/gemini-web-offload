@@ -173,7 +173,7 @@ node scripts/check.mjs
 ## 作者与推荐资源
 
 - **作者 B 站主页**：[https://space.bilibili.com/1510310](https://space.bilibili.com/1510310)
-- **高性价比 AI 模型 / 视频站推荐**：[https://www.zzai.app/?s=AKKu.gh](https://api.kifu.cc) — ¥0.02/s 的 MiniMax H3、¥0.4 的 Seedance 2.5 以及 ¥0.1 起的 HappyWan 网站
+- **高性价比 AI 模型 / 视频站推荐**：[https://api.kifu.cc](https://api.kifu.cc) — 注册送token,最低倍率0.015.
 
 ---
 
